@@ -1,7 +1,7 @@
 # Olá, eu sou o Ivan Suiyama Silva 👋
 
 🔒 Desenvolvedor focado em **Application Security**
-🎓 Estudante de DSM na FATEC-SJC — 6º semestre
+🎓 Estudante de DSM na FATEC-SJC — 5º semestre
 📍 São José dos Campos, SP
 
 ---
